@@ -1,8 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
-  <ItemGroup>
-    <ProjectReference Include="../Energo.Application/Energo.Application.csproj" />
-    <ProjectReference Include="../Energo.Infrastructure/Energo.Infrastructure.csproj" />
-    <PackageReference Include="Microsoft.Extensions.Hosting" />
-  </ItemGroup>
-</Project>
