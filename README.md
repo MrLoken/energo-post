@@ -1,5 +1,7 @@
 # Энергоконтроль
 
+[Открыть публичную демонстрацию](https://mrloken.github.io/energo-post/) — просмотр вымышленных данных, без серверных изменений.
+
 ## Полный проект с подключённым backend
 
 Актуальная интегрированная версия находится в [veryvibecoded-main](veryvibecoded-main/README.md): .NET API, PostgreSQL, Worker и исходный React-интерфейс, перенесённый в TypeScript. Для запуска при работающем Docker Desktop:
