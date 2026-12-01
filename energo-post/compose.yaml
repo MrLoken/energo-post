@@ -1,0 +1,84 @@
+name: energo
+x-database: &database-environment
+  ConnectionStrings__Database: Host=db;Port=5432;Database=energo;Username=energo;Password=${POSTGRES_PASSWORD:-local-development-only-change-me}
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: energo
+      POSTGRES_USER: energo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-development-only-change-me}
+    volumes:
+      - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U energo -d energo"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  migrator:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+      args: { PROJECT: Migrator }
+    command: [dotnet, Energo.Migrator.dll]
+    environment:
+      <<: *database-environment
+      BootstrapAdministrator__Email: ${BOOTSTRAP_ADMIN_EMAIL:-}
+      BootstrapAdministrator__Password: ${BOOTSTRAP_ADMIN_PASSWORD:-}
+    depends_on:
+      db: { condition: service_healthy }
+    restart: "no"
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+      args: { PROJECT: Api }
+    command: [dotnet, Energo.Api.dll]
+    environment:
+      <<: *database-environment
+      ASPNETCORE_ENVIRONMENT: Development
+      Jwt__Issuer: energo
+      Jwt__Audience: energo-web
+      Jwt__SigningKey: ${JWT_SIGNING_KEY:-local-development-key-change-before-deployment-64-characters-long}
+    depends_on:
+      migrator: { condition: service_completed_successfully }
+    restart: unless-stopped
+  worker:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+      args: { PROJECT: Worker }
+    command: [dotnet, Energo.Worker.dll]
+    environment:
+      <<: *database-environment
+      Calculation__InvalidationServiceSubjectId: ${CALCULATION_INVALIDATION_SERVICE_SUBJECT_ID:-}
+    depends_on:
+      migrator: { condition: service_completed_successfully }
+    restart: unless-stopped
+  web:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.web
+    ports: ["127.0.0.1:${HTTP_PORT:-8081}:8080"]
+    depends_on: [api]
+    restart: unless-stopped
+  runner-check:
+    profiles: [tools]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+      args: { PROJECT: ScriptRunner }
+    command: [dotnet, Energo.ScriptRunner.dll, --self-test]
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    pids_limit: 64
+    cpus: 1
+    environment: { DOTNET_EnableDiagnostics: "0" }
+    tmpfs: [/tmp:size=16m,mode=1777]
+    restart: "no"
+volumes:
+  postgres-data:

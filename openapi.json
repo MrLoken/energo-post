@@ -1,0 +1,569 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Энергоконтроль",
+    "version": "1.0.0",
+    "description": "Демонстрационный API с синтетическими данными. Создайте сессию и передавайте полученную cookie."
+  },
+  "paths": {
+    "/api/state": {
+      "get": {
+        "summary": "Сводное состояние рабочего пространства",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      }
+    },
+    "/api/branches": {
+      "get": {
+        "summary": "Реестр доступных объектов",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      },
+      "post": {
+        "summary": "Создать или обновить отделение",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "code",
+                  "city",
+                  "region",
+                  "address",
+                  "area",
+                  "floors",
+                  "hours",
+                  "person",
+                  "visitors",
+                  "type_id"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "code": {
+                    "type": "string",
+                    "pattern": "^[0-9]{6}$"
+                  },
+                  "city": {
+                    "type": "string"
+                  },
+                  "region": {
+                    "type": "string"
+                  },
+                  "address": {
+                    "type": "string"
+                  },
+                  "area": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "floors": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "hours": {
+                    "type": "string"
+                  },
+                  "person": {
+                    "type": "string"
+                  },
+                  "visitors": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "type_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "photo": {
+                    "type": "string"
+                  },
+                  "equipment": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  },
+                  "params": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        }
+      }
+    },
+    "/api/readings": {
+      "get": {
+        "summary": "Показания и начисления",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      },
+      "post": {
+        "summary": "Внести показание или пакет",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "required": [
+                      "branch_id",
+                      "resource_id",
+                      "day",
+                      "value"
+                    ],
+                    "properties": {
+                      "branch_id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "resource_id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "day": {
+                        "type": "string",
+                        "format": "date"
+                      },
+                      "value": {
+                        "type": "number",
+                        "minimum": 0
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "rows"
+                    ],
+                    "properties": {
+                      "rows": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "required": [
+                            "branch_id",
+                            "resource_id",
+                            "day",
+                            "value"
+                          ],
+                          "properties": {
+                            "branch_id": {
+                              "type": "integer",
+                              "minimum": 1
+                            },
+                            "resource_id": {
+                              "type": "integer",
+                              "minimum": 1
+                            },
+                            "day": {
+                              "type": "string",
+                              "format": "date"
+                            },
+                            "value": {
+                              "type": "number",
+                              "minimum": 0
+                            }
+                          }
+                        },
+                        "maxItems": 3000,
+                        "minItems": 1
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        }
+      }
+    },
+    "/api/tasks": {
+      "get": {
+        "summary": "Работы и статусы",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      },
+      "post": {
+        "summary": "Запланировать работу",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "branch_id",
+                  "work_id",
+                  "day",
+                  "person"
+                ],
+                "properties": {
+                  "branch_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "work_id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "day": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "person": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        }
+      }
+    },
+    "/api/catalog": {
+      "get": {
+        "summary": "Справочники",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      },
+      "post": {
+        "summary": "Создать или обновить запись",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "name"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "type",
+                      "resource",
+                      "work",
+                      "equipment",
+                      "param"
+                    ]
+                  },
+                  "id": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "rate": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "unit": {
+                    "type": "string"
+                  },
+                  "dtype": {
+                    "type": "string",
+                    "enum": [
+                      "text",
+                      "number",
+                      "date",
+                      "bool"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        }
+      }
+    },
+    "/api/monthly": {
+      "get": {
+        "summary": "Месячное потребление и стоимость",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      }
+    },
+    "/api/export.csv": {
+      "get": {
+        "summary": "Все доступные показания в CSV для Excel",
+        "responses": {
+          "200": {
+            "description": "Данные в области доступа роли",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Требуется сессия"
+          }
+        }
+      }
+    },
+    "/api/session": {
+      "post": {
+        "summary": "Начать демосессию",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "role"
+                ],
+                "properties": {
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "admin",
+                      "staff",
+                      "head",
+                      "service",
+                      "region"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        },
+        "security": []
+      }
+    },
+    "/api/complete": {
+      "post": {
+        "summary": "Отметить работу выполненной",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "id"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Сохранено"
+          },
+          "400": {
+            "description": "Ошибка проверки данных"
+          },
+          "403": {
+            "description": "Недостаточно прав"
+          },
+          "409": {
+            "description": "Конфликт с существующей записью"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "sessionCookie": {
+        "type": "apiKey",
+        "in": "cookie",
+        "name": "energy_session"
+      }
+    }
+  },
+  "security": [
+    {
+      "sessionCookie": []
+    }
+  ]
+}
