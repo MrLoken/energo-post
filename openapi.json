@@ -29982,7 +29982,7 @@
           "$ref": "#/components/schemas/FieldValue"
         },
         "maxProperties": 200,
-        "description": "Ключ — стабильный UUID определения поля. null выражается через kind:null."
+        "description": "Ключ - стабильный UUID определения поля. null выражается через kind:null."
       },
       "Address": {
         "type": "object",
