@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Energo.Api/Energo.Api.csproj" />
+    <Project Path="src/Energo.Application/Energo.Application.csproj" />
+    <Project Path="src/Energo.Contracts/Energo.Contracts.csproj" />
+    <Project Path="src/Energo.Domain/Energo.Domain.csproj" />
+    <Project Path="src/Energo.Infrastructure/Energo.Infrastructure.csproj" />
+    <Project Path="src/Energo.Persistence/Energo.Persistence.csproj" />
+    <Project Path="src/Energo.Migrator/Energo.Migrator.csproj" />
+    <Project Path="src/Energo.Presentation/Energo.Presentation.csproj" />
+    <Project Path="src/Energo.ScriptProtocol/Energo.ScriptProtocol.csproj" />
+    <Project Path="src/Energo.ScriptRunner/Energo.ScriptRunner.csproj" />
+    <Project Path="src/Energo.Worker/Energo.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Energo.Api.Tests/Energo.Api.Tests.csproj" />
+    <Project Path="tests/Energo.Architecture.Tests/Energo.Architecture.Tests.csproj" />
+    <Project Path="tests/Energo.Domain.Tests/Energo.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

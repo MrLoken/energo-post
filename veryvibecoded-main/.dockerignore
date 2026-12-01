@@ -1,0 +1,10 @@
+**/bin
+**/obj
+**/node_modules
+web/dist
+.git
+.env
+TestResults
+
+.preview
+audit-results

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Energo.Application/Energo.Application.csproj" />
+    <ProjectReference Include="../Energo.ScriptProtocol/Energo.ScriptProtocol.csproj" />
+    <ProjectReference Include="../Energo.Persistence/Energo.Persistence.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>

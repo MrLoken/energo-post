@@ -1,0 +1,28 @@
+stages: [verify]
+backend:
+  stage: verify
+  image: mcr.microsoft.com/dotnet/sdk:10.0.401
+  services:
+    - name: postgres:18-alpine
+      alias: postgres
+  variables:
+    POSTGRES_DB: energo_test_ci
+    POSTGRES_USER: energo_test
+    POSTGRES_PASSWORD: ephemeral-ci-test-only
+    ENERGO_TEST_DATABASE: "Host=postgres;Database=energo_test_ci;Username=energo_test;Password=ephemeral-ci-test-only"
+  script:
+    - dotnet restore Energo.slnx --locked-mode
+    - dotnet build Energo.slnx -c Release --no-restore
+    - dotnet test Energo.slnx -c Release --no-build --no-restore
+    - dotnet tool restore
+    - dotnet ef migrations has-pending-model-changes --project src/Energo.Persistence --startup-project src/Energo.Persistence
+    - dotnet run --project src/Energo.ScriptRunner -c Release --no-build -- --self-test
+frontend:
+  stage: verify
+  image: node:22-alpine
+  script:
+    - cd web
+    - npm ci
+    - npm run generate
+    - git diff --exit-code -- src/infrastructure/http/schema.d.ts
+    - npm run build

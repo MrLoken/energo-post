@@ -1,0 +1,4810 @@
+{
+  "branches": [
+    {
+      "id": 1,
+      "code": "101000",
+      "city": "Москва",
+      "region": "Москва",
+      "address": "ул. Мясницкая, 26",
+      "area": 180.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Мария Орлова",
+      "visitors": 1980,
+      "type_id": 1,
+      "photo": "/branch.jpg",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 2,
+      "code": "190000",
+      "city": "Санкт-Петербург",
+      "region": "Санкт-Петербург",
+      "address": "Почтамтская ул., 9",
+      "area": 227.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Олег Белов",
+      "visitors": 2497,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 3,
+      "code": "420111",
+      "city": "Казань",
+      "region": "Татарстан",
+      "address": "ул. Кремлёвская, 8",
+      "area": 274.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Анна Захарова",
+      "visitors": 3014,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 4,
+      "code": "119019",
+      "city": "Москва",
+      "region": "Москва",
+      "address": "ул. Арбат, 12",
+      "area": 321.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Виктор Смирнов",
+      "visitors": 3531,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 5,
+      "code": "141400",
+      "city": "Химки",
+      "region": "Московская область",
+      "address": "ул. Московская, 14",
+      "area": 368.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Мария Орлова",
+      "visitors": 4048,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 6,
+      "code": "188300",
+      "city": "Гатчина",
+      "region": "Ленинградская область",
+      "address": "пр. 25 Октября, 18",
+      "area": 415.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Олег Белов",
+      "visitors": 4565,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 7,
+      "code": "140000",
+      "city": "Люберцы",
+      "region": "Московская область",
+      "address": "ул. Кирова, 16",
+      "area": 462.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Анна Захарова",
+      "visitors": 5082,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 8,
+      "code": "197101",
+      "city": "Санкт-Петербург",
+      "region": "Санкт-Петербург",
+      "address": "Каменноостровский пр., 22",
+      "area": 199.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Виктор Смирнов",
+      "visitors": 2189,
+      "type_id": 1,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 9,
+      "code": "422540",
+      "city": "Зеленодольск",
+      "region": "Татарстан",
+      "address": "ул. Ленина, 7",
+      "area": 246.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Мария Орлова",
+      "visitors": 2706,
+      "type_id": 2,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 10,
+      "code": "143000",
+      "city": "Одинцово",
+      "region": "Московская область",
+      "address": "ул. Молодёжная, 5",
+      "area": 293.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Олег Белов",
+      "visitors": 3223,
+      "type_id": 2,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 11,
+      "code": "187000",
+      "city": "Тосно",
+      "region": "Ленинградская область",
+      "address": "Советская ул., 11",
+      "area": 340.0,
+      "floors": 1,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Анна Захарова",
+      "visitors": 3740,
+      "type_id": 2,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    },
+    {
+      "id": 12,
+      "code": "422520",
+      "city": "Васильево",
+      "region": "Татарстан",
+      "address": "ул. Свободы, 3",
+      "area": 387.0,
+      "floors": 2,
+      "hours": "Пн–сб, 09:00–20:00",
+      "person": "Виктор Смирнов",
+      "visitors": 4257,
+      "type_id": 3,
+      "photo": "",
+      "equipment": [
+        8,
+        9,
+        10
+      ],
+      "params": {}
+    }
+  ],
+  "catalog": [
+    {
+      "id": 1,
+      "kind": "type",
+      "name": "Городское",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 2,
+      "kind": "type",
+      "name": "Районное",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 3,
+      "kind": "type",
+      "name": "Сельское",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 4,
+      "kind": "work",
+      "name": "Уборка помещений",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 5,
+      "kind": "work",
+      "name": "Техническое обслуживание",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 6,
+      "kind": "work",
+      "name": "Поверка счётчика",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 7,
+      "kind": "work",
+      "name": "Ремонт оборудования",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 8,
+      "kind": "equipment",
+      "name": "Счётчик электроэнергии",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 9,
+      "kind": "equipment",
+      "name": "Тепловой узел",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 10,
+      "kind": "equipment",
+      "name": "Водомер",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "text"
+    },
+    {
+      "id": 11,
+      "kind": "param",
+      "name": "Дата обследования",
+      "unit": "",
+      "rate": 0.0,
+      "dtype": "date"
+    },
+    {
+      "id": 12,
+      "kind": "resource",
+      "name": "Электроэнергия",
+      "unit": "кВт·ч",
+      "rate": 7.25,
+      "dtype": "text"
+    },
+    {
+      "id": 13,
+      "kind": "resource",
+      "name": "Тепло",
+      "unit": "Гкал",
+      "rate": 2380.0,
+      "dtype": "text"
+    },
+    {
+      "id": 14,
+      "kind": "resource",
+      "name": "Вода",
+      "unit": "м³",
+      "rate": 52.0,
+      "dtype": "text"
+    },
+    {
+      "id": 15,
+      "kind": "resource",
+      "name": "Газ",
+      "unit": "м³",
+      "rate": 8.4,
+      "dtype": "text"
+    }
+  ],
+  "readings": [
+    {
+      "id": 432,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 13726.295,
+      "rate": 8.4,
+      "usage": 294.662,
+      "cost": 2475.16
+    },
+    {
+      "id": 423,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11758.18,
+      "rate": 52.0,
+      "usage": 53.638,
+      "cost": 2789.18
+    },
+    {
+      "id": 414,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 11412.299,
+      "rate": 2380.0,
+      "usage": 10.136,
+      "cost": 24123.68
+    },
+    {
+      "id": 405,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 35317.885,
+      "rate": 7.25,
+      "usage": 3014.73,
+      "cost": 21856.79
+    },
+    {
+      "id": 396,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 13331.103,
+      "rate": 8.4,
+      "usage": 269.892,
+      "cost": 2267.09
+    },
+    {
+      "id": 387,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11586.65,
+      "rate": 52.0,
+      "usage": 45.696,
+      "cost": 2376.19
+    },
+    {
+      "id": 378,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 11282.327,
+      "rate": 2380.0,
+      "usage": 8.629,
+      "cost": 20537.02
+    },
+    {
+      "id": 369,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 32409.989,
+      "rate": 7.25,
+      "usage": 2760.12,
+      "cost": 20010.87
+    },
+    {
+      "id": 360,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 12913.737,
+      "rate": 8.4,
+      "usage": 225.464,
+      "cost": 1893.9
+    },
+    {
+      "id": 351,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11418.315,
+      "rate": 52.0,
+      "usage": 41.02,
+      "cost": 2133.04
+    },
+    {
+      "id": 342,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 11153.098,
+      "rate": 2380.0,
+      "usage": 7.753,
+      "cost": 18452.14
+    },
+    {
+      "id": 333,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 29283.78,
+      "rate": 7.25,
+      "usage": 2306.496,
+      "cost": 16722.1
+    },
+    {
+      "id": 324,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 12514.89,
+      "rate": 8.4,
+      "usage": 197.267,
+      "cost": 1657.04
+    },
+    {
+      "id": 315,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11247.369,
+      "rate": 52.0,
+      "usage": 33.407,
+      "cost": 1737.16
+    },
+    {
+      "id": 306,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 11023.228,
+      "rate": 2380.0,
+      "usage": 6.31,
+      "cost": 15017.8
+    },
+    {
+      "id": 297,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 27468.159,
+      "rate": 7.25,
+      "usage": 3167.004,
+      "cost": 22960.78
+    },
+    {
+      "id": 288,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 12100.289,
+      "rate": 8.4,
+      "usage": 154.742,
+      "cost": 1299.83
+    },
+    {
+      "id": 279,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11076.395,
+      "rate": 52.0,
+      "usage": 26.188,
+      "cost": 1361.78
+    },
+    {
+      "id": 270,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10893.876,
+      "rate": 2380.0,
+      "usage": 5.319,
+      "cost": 12659.22
+    },
+    {
+      "id": 261,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 23223.893,
+      "rate": 7.25,
+      "usage": 1582.846,
+      "cost": 11475.63
+    },
+    {
+      "id": 252,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 13608.199,
+      "rate": 8.4,
+      "usage": 374.22,
+      "cost": 3143.45
+    },
+    {
+      "id": 243,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11237.346,
+      "rate": 52.0,
+      "usage": 63.386,
+      "cost": 3296.07
+    },
+    {
+      "id": 234,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10827.513,
+      "rate": 2380.0,
+      "usage": 11.975,
+      "cost": 28500.5
+    },
+    {
+      "id": 225,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 39329.617,
+      "rate": 7.25,
+      "usage": 3561.096,
+      "cost": 25817.95
+    },
+    {
+      "id": 216,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 13190.078,
+      "rate": 8.4,
+      "usage": 326.066,
+      "cost": 2738.95
+    },
+    {
+      "id": 207,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 11065.364,
+      "rate": 52.0,
+      "usage": 55.195,
+      "cost": 2870.14
+    },
+    {
+      "id": 198,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10698.312,
+      "rate": 2380.0,
+      "usage": 11.205,
+      "cost": 26667.9
+    },
+    {
+      "id": 189,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 36451.23,
+      "rate": 7.25,
+      "usage": 3334.94,
+      "cost": 24178.32
+    },
+    {
+      "id": 180,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 12770.07,
+      "rate": 8.4,
+      "usage": 280.195,
+      "cost": 2353.64
+    },
+    {
+      "id": 171,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 10897.945,
+      "rate": 52.0,
+      "usage": 51.005,
+      "cost": 2652.26
+    },
+    {
+      "id": 162,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10573.898,
+      "rate": 2380.0,
+      "usage": 15.132,
+      "cost": 36014.16
+    },
+    {
+      "id": 153,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 33299.695,
+      "rate": 7.25,
+      "usage": 2866.72,
+      "cost": 20783.72
+    },
+    {
+      "id": 144,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 12374.192,
+      "rate": 8.4,
+      "usage": 254.81,
+      "cost": 2140.4
+    },
+    {
+      "id": 135,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 10726.498,
+      "rate": 52.0,
+      "usage": 43.142,
+      "cost": 2243.38
+    },
+    {
+      "id": 126,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10438.453,
+      "rate": 2380.0,
+      "usage": 8.147,
+      "cost": 19389.86
+    },
+    {
+      "id": 117,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 30384.724,
+      "rate": 7.25,
+      "usage": 2605.878,
+      "cost": 18892.62
+    },
+    {
+      "id": 108,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 11957.354,
+      "rate": 8.4,
+      "usage": 210.843,
+      "cost": 1771.08
+    },
+    {
+      "id": 99,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 10579.926,
+      "rate": 52.0,
+      "usage": 60.225,
+      "cost": 3131.7
+    },
+    {
+      "id": 90,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10309.2,
+      "rate": 2380.0,
+      "usage": 7.25,
+      "cost": 17255.0
+    },
+    {
+      "id": 81,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 27263.329,
+      "rate": 7.25,
+      "usage": 2156.928,
+      "cost": 15637.73
+    },
+    {
+      "id": 72,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 11557.808,
+      "rate": 8.4,
+      "usage": 182.031,
+      "cost": 1529.06
+    },
+    {
+      "id": 63,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 10387.184,
+      "rate": 52.0,
+      "usage": 30.827,
+      "cost": 1603.0
+    },
+    {
+      "id": 54,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10179.348,
+      "rate": 2380.0,
+      "usage": 5.823,
+      "cost": 13858.74
+    },
+    {
+      "id": 45,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 24292.141,
+      "rate": 7.25,
+      "usage": 1861.4,
+      "cost": 13495.15
+    },
+    {
+      "id": 36,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-10-31",
+      "value": 11143.683,
+      "rate": 8.4,
+      "usage": 139.968,
+      "cost": 1175.73
+    },
+    {
+      "id": 27,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-10-31",
+      "value": 10216.307,
+      "rate": 52.0,
+      "usage": 23.688,
+      "cost": 1231.78
+    },
+    {
+      "id": 18,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-10-31",
+      "value": 10049.973,
+      "rate": 2380.0,
+      "usage": 4.811,
+      "cost": 11450.18
+    },
+    {
+      "id": 9,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-10-31",
+      "value": 22017.591,
+      "rate": 7.25,
+      "usage": 2247.8,
+      "cost": 16296.55
+    },
+    {
+      "id": 431,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 13431.633,
+      "rate": 8.4,
+      "usage": 304.066,
+      "cost": 2554.15
+    },
+    {
+      "id": 422,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11704.542,
+      "rate": 52.0,
+      "usage": 51.504,
+      "cost": 2678.21
+    },
+    {
+      "id": 413,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 11402.163,
+      "rate": 2380.0,
+      "usage": 9.73,
+      "cost": 23157.4
+    },
+    {
+      "id": 404,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 32303.155,
+      "rate": 7.25,
+      "usage": 2893.506,
+      "cost": 20977.92
+    },
+    {
+      "id": 395,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 13061.211,
+      "rate": 8.4,
+      "usage": 259.124,
+      "cost": 2176.64
+    },
+    {
+      "id": 386,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11540.954,
+      "rate": 52.0,
+      "usage": 43.863,
+      "cost": 2280.88
+    },
+    {
+      "id": 377,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 11273.698,
+      "rate": 2380.0,
+      "usage": 8.905,
+      "cost": 21193.9
+    },
+    {
+      "id": 368,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 29649.869,
+      "rate": 7.25,
+      "usage": 2650.273,
+      "cost": 19214.48
+    },
+    {
+      "id": 359,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 12688.273,
+      "rate": 8.4,
+      "usage": 216.397,
+      "cost": 1817.73
+    },
+    {
+      "id": 350,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11377.295,
+      "rate": 52.0,
+      "usage": 39.392,
+      "cost": 2048.38
+    },
+    {
+      "id": 341,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 11145.345,
+      "rate": 2380.0,
+      "usage": 7.443,
+      "cost": 17714.34
+    },
+    {
+      "id": 332,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 26977.284,
+      "rate": 7.25,
+      "usage": 2213.996,
+      "cost": 16051.47
+    },
+    {
+      "id": 323,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 12317.623,
+      "rate": 8.4,
+      "usage": 189.417,
+      "cost": 1591.1
+    },
+    {
+      "id": 314,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11213.962,
+      "rate": 52.0,
+      "usage": 32.071,
+      "cost": 1667.69
+    },
+    {
+      "id": 305,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 11016.918,
+      "rate": 2380.0,
+      "usage": 6.056,
+      "cost": 14413.28
+    },
+    {
+      "id": 296,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 24301.155,
+      "rate": 7.25,
+      "usage": 1937.117,
+      "cost": 14044.1
+    },
+    {
+      "id": 287,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 11945.547,
+      "rate": 8.4,
+      "usage": 148.537,
+      "cost": 1247.71
+    },
+    {
+      "id": 278,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11050.207,
+      "rate": 52.0,
+      "usage": 27.024,
+      "cost": 1405.25
+    },
+    {
+      "id": 269,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10888.557,
+      "rate": 2380.0,
+      "usage": 5.108,
+      "cost": 12157.04
+    },
+    {
+      "id": 260,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 21641.047,
+      "rate": 7.25,
+      "usage": 1519.532,
+      "cost": 11016.61
+    },
+    {
+      "id": 251,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 13233.979,
+      "rate": 8.4,
+      "usage": 359.363,
+      "cost": 3018.65
+    },
+    {
+      "id": 242,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11173.96,
+      "rate": 52.0,
+      "usage": 60.857,
+      "cost": 3164.56
+    },
+    {
+      "id": 233,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10815.538,
+      "rate": 2380.0,
+      "usage": 11.495,
+      "cost": 27358.1
+    },
+    {
+      "id": 224,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 35768.521,
+      "rate": 7.25,
+      "usage": 3674.748,
+      "cost": 26641.92
+    },
+    {
+      "id": 215,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 12864.012,
+      "rate": 8.4,
+      "usage": 313.023,
+      "cost": 2629.39
+    },
+    {
+      "id": 206,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 11010.169,
+      "rate": 52.0,
+      "usage": 52.976,
+      "cost": 2754.75
+    },
+    {
+      "id": 197,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10687.107,
+      "rate": 2380.0,
+      "usage": 10.76,
+      "cost": 25608.8
+    },
+    {
+      "id": 188,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 33116.29,
+      "rate": 7.25,
+      "usage": 3201.883,
+      "cost": 23213.65
+    },
+    {
+      "id": 179,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 12489.875,
+      "rate": 8.4,
+      "usage": 289.138,
+      "cost": 2428.76
+    },
+    {
+      "id": 170,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 10846.94,
+      "rate": 52.0,
+      "usage": 48.975,
+      "cost": 2546.7
+    },
+    {
+      "id": 161,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10558.766,
+      "rate": 2380.0,
+      "usage": 9.252,
+      "cost": 22019.76
+    },
+    {
+      "id": 152,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 30432.975,
+      "rate": 7.25,
+      "usage": 2751.448,
+      "cost": 19948.0
+    },
+    {
+      "id": 143,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 12119.382,
+      "rate": 8.4,
+      "usage": 244.643,
+      "cost": 2055.0
+    },
+    {
+      "id": 134,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 10683.356,
+      "rate": 52.0,
+      "usage": 41.412,
+      "cost": 2153.42
+    },
+    {
+      "id": 125,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10430.306,
+      "rate": 2380.0,
+      "usage": 8.407,
+      "cost": 20008.66
+    },
+    {
+      "id": 116,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 27778.846,
+      "rate": 7.25,
+      "usage": 2502.169,
+      "cost": 18140.73
+    },
+    {
+      "id": 107,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 11746.511,
+      "rate": 8.4,
+      "usage": 202.365,
+      "cost": 1699.87
+    },
+    {
+      "id": 98,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 10519.701,
+      "rate": 52.0,
+      "usage": 36.837,
+      "cost": 1915.52
+    },
+    {
+      "id": 89,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10301.95,
+      "rate": 2380.0,
+      "usage": 6.961,
+      "cost": 16567.18
+    },
+    {
+      "id": 80,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 25106.401,
+      "rate": 7.25,
+      "usage": 2070.426,
+      "cost": 15010.59
+    },
+    {
+      "id": 71,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 11375.777,
+      "rate": 8.4,
+      "usage": 174.787,
+      "cost": 1468.21
+    },
+    {
+      "id": 62,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 10356.357,
+      "rate": 52.0,
+      "usage": 29.594,
+      "cost": 1538.89
+    },
+    {
+      "id": 53,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10173.525,
+      "rate": 2380.0,
+      "usage": 5.588,
+      "cost": 13299.44
+    },
+    {
+      "id": 44,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 22430.741,
+      "rate": 7.25,
+      "usage": 1787.502,
+      "cost": 12959.39
+    },
+    {
+      "id": 35,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-09-30",
+      "value": 11003.715,
+      "rate": 8.4,
+      "usage": 134.355,
+      "cost": 1128.58
+    },
+    {
+      "id": 26,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-09-30",
+      "value": 10192.619,
+      "rate": 52.0,
+      "usage": 24.444,
+      "cost": 1271.09
+    },
+    {
+      "id": 17,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-09-30",
+      "value": 10045.162,
+      "rate": 2380.0,
+      "usage": 4.62,
+      "cost": 10995.6
+    },
+    {
+      "id": 8,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-09-30",
+      "value": 19769.791,
+      "rate": 7.25,
+      "usage": 1374.451,
+      "cost": 9964.77
+    },
+    {
+      "id": 430,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 13127.567,
+      "rate": 8.4,
+      "usage": 282.405,
+      "cost": 2372.2
+    },
+    {
+      "id": 421,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11653.038,
+      "rate": 52.0,
+      "usage": 47.825,
+      "cost": 2486.9
+    },
+    {
+      "id": 412,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 11392.433,
+      "rate": 2380.0,
+      "usage": 9.033,
+      "cost": 21498.54
+    },
+    {
+      "id": 403,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 29409.649,
+      "rate": 7.25,
+      "usage": 2887.794,
+      "cost": 20936.51
+    },
+    {
+      "id": 394,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12802.087,
+      "rate": 8.4,
+      "usage": 240.589,
+      "cost": 2020.95
+    },
+    {
+      "id": 385,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11497.091,
+      "rate": 52.0,
+      "usage": 40.717,
+      "cost": 2117.28
+    },
+    {
+      "id": 376,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 11264.793,
+      "rate": 2380.0,
+      "usage": 8.27,
+      "cost": 19682.6
+    },
+    {
+      "id": 367,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 26999.596,
+      "rate": 7.25,
+      "usage": 2460.968,
+      "cost": 17842.02
+    },
+    {
+      "id": 358,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12471.876,
+      "rate": 8.4,
+      "usage": 215.97,
+      "cost": 1814.15
+    },
+    {
+      "id": 349,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11337.903,
+      "rate": 52.0,
+      "usage": 36.582,
+      "cost": 1902.26
+    },
+    {
+      "id": 340,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 11137.902,
+      "rate": 2380.0,
+      "usage": 6.911,
+      "cost": 16448.18
+    },
+    {
+      "id": 331,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 24763.288,
+      "rate": 7.25,
+      "usage": 2055.184,
+      "cost": 14900.08
+    },
+    {
+      "id": 322,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12128.206,
+      "rate": 8.4,
+      "usage": 175.887,
+      "cost": 1477.45
+    },
+    {
+      "id": 313,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11181.891,
+      "rate": 52.0,
+      "usage": 29.773,
+      "cost": 1548.2
+    },
+    {
+      "id": 304,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 11010.862,
+      "rate": 2380.0,
+      "usage": 6.044,
+      "cost": 14384.72
+    },
+    {
+      "id": 295,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 22364.038,
+      "rate": 7.25,
+      "usage": 1798.939,
+      "cost": 13042.31
+    },
+    {
+      "id": 286,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 11797.01,
+      "rate": 8.4,
+      "usage": 137.882,
+      "cost": 1158.21
+    },
+    {
+      "id": 277,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11023.183,
+      "rate": 52.0,
+      "usage": 25.099,
+      "cost": 1305.15
+    },
+    {
+      "id": 268,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10883.449,
+      "rate": 2380.0,
+      "usage": 4.743,
+      "cost": 11288.34
+    },
+    {
+      "id": 259,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 20121.515,
+      "rate": 7.25,
+      "usage": 1410.691,
+      "cost": 10227.51
+    },
+    {
+      "id": 250,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12874.616,
+      "rate": 8.4,
+      "usage": 333.729,
+      "cost": 2803.32
+    },
+    {
+      "id": 241,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 11113.103,
+      "rate": 52.0,
+      "usage": 56.504,
+      "cost": 2938.21
+    },
+    {
+      "id": 232,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10804.043,
+      "rate": 2380.0,
+      "usage": 10.67,
+      "cost": 25394.6
+    },
+    {
+      "id": 223,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 32093.773,
+      "rate": 7.25,
+      "usage": 3412.97,
+      "cost": 24744.03
+    },
+    {
+      "id": 214,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12550.989,
+      "rate": 8.4,
+      "usage": 290.602,
+      "cost": 2441.06
+    },
+    {
+      "id": 205,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10957.193,
+      "rate": 52.0,
+      "usage": 52.871,
+      "cost": 2749.29
+    },
+    {
+      "id": 196,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10676.347,
+      "rate": 2380.0,
+      "usage": 9.993,
+      "cost": 23783.34
+    },
+    {
+      "id": 187,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 29914.407,
+      "rate": 7.25,
+      "usage": 2972.861,
+      "cost": 21553.24
+    },
+    {
+      "id": 178,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 12200.737,
+      "rate": 8.4,
+      "usage": 268.54,
+      "cost": 2255.74
+    },
+    {
+      "id": 169,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10797.965,
+      "rate": 52.0,
+      "usage": 45.477,
+      "cost": 2364.8
+    },
+    {
+      "id": 160,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10549.514,
+      "rate": 2380.0,
+      "usage": 8.59,
+      "cost": 20444.2
+    },
+    {
+      "id": 151,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 27681.527,
+      "rate": 7.25,
+      "usage": 2746.016,
+      "cost": 19908.62
+    },
+    {
+      "id": 142,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 11874.739,
+      "rate": 8.4,
+      "usage": 227.145,
+      "cost": 1908.02
+    },
+    {
+      "id": 133,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10641.944,
+      "rate": 52.0,
+      "usage": 38.442,
+      "cost": 1998.98
+    },
+    {
+      "id": 124,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10421.899,
+      "rate": 2380.0,
+      "usage": 7.808,
+      "cost": 18583.04
+    },
+    {
+      "id": 115,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 25276.677,
+      "rate": 7.25,
+      "usage": 2323.443,
+      "cost": 16844.96
+    },
+    {
+      "id": 106,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 11544.146,
+      "rate": 8.4,
+      "usage": 201.965,
+      "cost": 1696.51
+    },
+    {
+      "id": 97,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10482.864,
+      "rate": 52.0,
+      "usage": 34.209,
+      "cost": 1778.87
+    },
+    {
+      "id": 88,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10294.989,
+      "rate": 2380.0,
+      "usage": 6.463,
+      "cost": 15381.94
+    },
+    {
+      "id": 79,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 23035.975,
+      "rate": 7.25,
+      "usage": 1921.913,
+      "cost": 13933.87
+    },
+    {
+      "id": 70,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 11200.99,
+      "rate": 8.4,
+      "usage": 162.302,
+      "cost": 1363.34
+    },
+    {
+      "id": 61,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10326.763,
+      "rate": 52.0,
+      "usage": 27.474,
+      "cost": 1428.65
+    },
+    {
+      "id": 52,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10167.937,
+      "rate": 2380.0,
+      "usage": 5.577,
+      "cost": 13273.26
+    },
+    {
+      "id": 43,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 20643.239,
+      "rate": 7.25,
+      "usage": 1659.997,
+      "cost": 12034.98
+    },
+    {
+      "id": 34,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-08-31",
+      "value": 10869.36,
+      "rate": 8.4,
+      "usage": 124.717,
+      "cost": 1047.62
+    },
+    {
+      "id": 25,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-08-31",
+      "value": 10168.175,
+      "rate": 52.0,
+      "usage": 22.703,
+      "cost": 1180.56
+    },
+    {
+      "id": 16,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-08-31",
+      "value": 10040.542,
+      "rate": 2380.0,
+      "usage": 4.29,
+      "cost": 10210.2
+    },
+    {
+      "id": 7,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-08-31",
+      "value": 18395.34,
+      "rate": 7.25,
+      "usage": 1276.002,
+      "cost": 9251.01
+    },
+    {
+      "id": 429,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 12845.162,
+      "rate": 8.4,
+      "usage": 288.769,
+      "cost": 2425.66
+    },
+    {
+      "id": 420,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 11605.213,
+      "rate": 52.0,
+      "usage": 48.892,
+      "cost": 2542.38
+    },
+    {
+      "id": 411,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 11383.4,
+      "rate": 2380.0,
+      "usage": 9.233,
+      "cost": 21974.54
+    },
+    {
+      "id": 402,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 26521.855,
+      "rate": 7.25,
+      "usage": 2953.166,
+      "cost": 21410.45
+    },
+    {
+      "id": 393,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 12561.498,
+      "rate": 8.4,
+      "usage": 245.932,
+      "cost": 2065.83
+    },
+    {
+      "id": 384,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 11456.374,
+      "rate": 52.0,
+      "usage": 44.744,
+      "cost": 2326.69
+    },
+    {
+      "id": 375,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 11256.523,
+      "rate": 2380.0,
+      "usage": 8.457,
+      "cost": 20127.66
+    },
+    {
+      "id": 366,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 24538.628,
+      "rate": 7.25,
+      "usage": 2515.891,
+      "cost": 18240.21
+    },
+    {
+      "id": 357,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 12255.906,
+      "rate": 8.4,
+      "usage": 220.859,
+      "cost": 1855.22
+    },
+    {
+      "id": 348,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 11301.321,
+      "rate": 52.0,
+      "usage": 37.402,
+      "cost": 1944.9
+    },
+    {
+      "id": 339,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 11130.991,
+      "rate": 2380.0,
+      "usage": 7.065,
+      "cost": 16814.7
+    },
+    {
+      "id": 330,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 22708.104,
+      "rate": 7.25,
+      "usage": 2258.444,
+      "cost": 16373.72
+    },
+    {
+      "id": 321,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11952.319,
+      "rate": 8.4,
+      "usage": 179.812,
+      "cost": 1510.42
+    },
+    {
+      "id": 312,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 11152.118,
+      "rate": 52.0,
+      "usage": 30.431,
+      "cost": 1582.41
+    },
+    {
+      "id": 303,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 11004.818,
+      "rate": 2380.0,
+      "usage": 6.181,
+      "cost": 14710.78
+    },
+    {
+      "id": 294,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 20565.099,
+      "rate": 7.25,
+      "usage": 1839.283,
+      "cost": 13334.8
+    },
+    {
+      "id": 285,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11659.128,
+      "rate": 8.4,
+      "usage": 151.519,
+      "cost": 1272.76
+    },
+    {
+      "id": 276,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10998.084,
+      "rate": 52.0,
+      "usage": 25.665,
+      "cost": 1334.58
+    },
+    {
+      "id": 267,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10878.706,
+      "rate": 2380.0,
+      "usage": 4.849,
+      "cost": 11540.62
+    },
+    {
+      "id": 258,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 18710.824,
+      "rate": 7.25,
+      "usage": 1441.858,
+      "cost": 10453.47
+    },
+    {
+      "id": 249,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 12540.887,
+      "rate": 8.4,
+      "usage": 341.214,
+      "cost": 2866.2
+    },
+    {
+      "id": 240,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 11056.599,
+      "rate": 52.0,
+      "usage": 57.759,
+      "cost": 3003.47
+    },
+    {
+      "id": 231,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10793.373,
+      "rate": 2380.0,
+      "usage": 11.726,
+      "cost": 27907.88
+    },
+    {
+      "id": 222,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 28680.803,
+      "rate": 7.25,
+      "usage": 3489.874,
+      "cost": 25301.59
+    },
+    {
+      "id": 213,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 12260.387,
+      "rate": 8.4,
+      "usage": 297.022,
+      "cost": 2494.98
+    },
+    {
+      "id": 204,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10904.322,
+      "rate": 52.0,
+      "usage": 54.068,
+      "cost": 2811.54
+    },
+    {
+      "id": 195,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10666.354,
+      "rate": 2380.0,
+      "usage": 10.217,
+      "cost": 24316.46
+    },
+    {
+      "id": 186,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 26941.546,
+      "rate": 7.25,
+      "usage": 3038.879,
+      "cost": 22031.87
+    },
+    {
+      "id": 177,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11932.197,
+      "rate": 8.4,
+      "usage": 274.591,
+      "cost": 2306.56
+    },
+    {
+      "id": 168,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10752.488,
+      "rate": 52.0,
+      "usage": 46.492,
+      "cost": 2417.58
+    },
+    {
+      "id": 159,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10540.924,
+      "rate": 2380.0,
+      "usage": 8.779,
+      "cost": 20894.02
+    },
+    {
+      "id": 150,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 24935.511,
+      "rate": 7.25,
+      "usage": 2808.179,
+      "cost": 20359.3
+    },
+    {
+      "id": 141,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11647.594,
+      "rate": 8.4,
+      "usage": 232.189,
+      "cost": 1950.39
+    },
+    {
+      "id": 132,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10603.502,
+      "rate": 52.0,
+      "usage": 42.244,
+      "cost": 2196.69
+    },
+    {
+      "id": 123,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10414.091,
+      "rate": 2380.0,
+      "usage": 7.984,
+      "cost": 19001.92
+    },
+    {
+      "id": 114,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 22953.234,
+      "rate": 7.25,
+      "usage": 2375.297,
+      "cost": 17220.9
+    },
+    {
+      "id": 105,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11342.181,
+      "rate": 8.4,
+      "usage": 206.537,
+      "cost": 1734.91
+    },
+    {
+      "id": 96,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10448.655,
+      "rate": 52.0,
+      "usage": 34.977,
+      "cost": 1818.8
+    },
+    {
+      "id": 87,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10288.526,
+      "rate": 2380.0,
+      "usage": 6.606,
+      "cost": 15722.28
+    },
+    {
+      "id": 78,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 21114.062,
+      "rate": 7.25,
+      "usage": 2111.992,
+      "cost": 15311.94
+    },
+    {
+      "id": 69,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 11038.688,
+      "rate": 8.4,
+      "usage": 165.924,
+      "cost": 1393.76
+    },
+    {
+      "id": 60,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10299.289,
+      "rate": 52.0,
+      "usage": 28.081,
+      "cost": 1460.21
+    },
+    {
+      "id": 51,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10162.36,
+      "rate": 2380.0,
+      "usage": 5.704,
+      "cost": 13575.52
+    },
+    {
+      "id": 42,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 18983.242,
+      "rate": 7.25,
+      "usage": 1697.225,
+      "cost": 12304.88
+    },
+    {
+      "id": 33,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-07-31",
+      "value": 10744.643,
+      "rate": 8.4,
+      "usage": 137.052,
+      "cost": 1151.24
+    },
+    {
+      "id": 24,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-07-31",
+      "value": 10145.472,
+      "rate": 52.0,
+      "usage": 23.214,
+      "cost": 1207.13
+    },
+    {
+      "id": 15,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-07-31",
+      "value": 10036.252,
+      "rate": 2380.0,
+      "usage": 4.386,
+      "cost": 10438.68
+    },
+    {
+      "id": 6,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-07-31",
+      "value": 17119.338,
+      "rate": 7.25,
+      "usage": 1304.194,
+      "cost": 9455.41
+    },
+    {
+      "id": 428,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 12556.393,
+      "rate": 8.4,
+      "usage": 307.107,
+      "cost": 2579.7
+    },
+    {
+      "id": 419,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 11556.321,
+      "rate": 52.0,
+      "usage": 51.986,
+      "cost": 2703.27
+    },
+    {
+      "id": 410,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 11374.167,
+      "rate": 2380.0,
+      "usage": 10.553,
+      "cost": 25116.14
+    },
+    {
+      "id": 401,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 23568.689,
+      "rate": 7.25,
+      "usage": 3141.031,
+      "cost": 22772.47
+    },
+    {
+      "id": 392,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 12315.566,
+      "rate": 8.4,
+      "usage": 261.465,
+      "cost": 2196.31
+    },
+    {
+      "id": 383,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 11411.63,
+      "rate": 52.0,
+      "usage": 47.595,
+      "cost": 2474.94
+    },
+    {
+      "id": 374,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 11248.066,
+      "rate": 2380.0,
+      "usage": 8.994,
+      "cost": 21405.72
+    },
+    {
+      "id": 365,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 22022.737,
+      "rate": 7.25,
+      "usage": 2675.086,
+      "cost": 19394.37
+    },
+    {
+      "id": 356,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 12035.047,
+      "rate": 8.4,
+      "usage": 234.909,
+      "cost": 1973.24
+    },
+    {
+      "id": 347,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 11263.919,
+      "rate": 52.0,
+      "usage": 39.773,
+      "cost": 2068.2
+    },
+    {
+      "id": 338,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 11123.926,
+      "rate": 2380.0,
+      "usage": 7.511,
+      "cost": 17876.18
+    },
+    {
+      "id": 329,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 20449.66,
+      "rate": 7.25,
+      "usage": 2402.36,
+      "cost": 17417.11
+    },
+    {
+      "id": 320,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11772.507,
+      "rate": 8.4,
+      "usage": 191.19,
+      "cost": 1606.0
+    },
+    {
+      "id": 311,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 11121.687,
+      "rate": 52.0,
+      "usage": 34.784,
+      "cost": 1808.77
+    },
+    {
+      "id": 302,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10998.637,
+      "rate": 2380.0,
+      "usage": 6.574,
+      "cost": 15646.12
+    },
+    {
+      "id": 293,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 18725.816,
+      "rate": 7.25,
+      "usage": 1955.877,
+      "cost": 14180.11
+    },
+    {
+      "id": 284,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11507.609,
+      "rate": 8.4,
+      "usage": 161.174,
+      "cost": 1353.86
+    },
+    {
+      "id": 275,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10972.419,
+      "rate": 52.0,
+      "usage": 27.294,
+      "cost": 1419.29
+    },
+    {
+      "id": 266,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10873.857,
+      "rate": 2380.0,
+      "usage": 5.155,
+      "cost": 12268.9
+    },
+    {
+      "id": 257,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 17268.966,
+      "rate": 7.25,
+      "usage": 1648.118,
+      "cost": 11948.86
+    },
+    {
+      "id": 248,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 12199.673,
+      "rate": 8.4,
+      "usage": 362.844,
+      "cost": 3047.89
+    },
+    {
+      "id": 239,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10998.84,
+      "rate": 52.0,
+      "usage": 61.407,
+      "cost": 3193.16
+    },
+    {
+      "id": 230,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10781.647,
+      "rate": 2380.0,
+      "usage": 12.473,
+      "cost": 29685.74
+    },
+    {
+      "id": 221,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 25190.929,
+      "rate": 7.25,
+      "usage": 3711.495,
+      "cost": 26908.34
+    },
+    {
+      "id": 212,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11963.365,
+      "rate": 8.4,
+      "usage": 339.512,
+      "cost": 2851.9
+    },
+    {
+      "id": 203,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10850.254,
+      "rate": 52.0,
+      "usage": 57.507,
+      "cost": 2990.36
+    },
+    {
+      "id": 194,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10656.137,
+      "rate": 2380.0,
+      "usage": 10.864,
+      "cost": 25856.32
+    },
+    {
+      "id": 185,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 23902.667,
+      "rate": 7.25,
+      "usage": 3230.808,
+      "cost": 23423.36
+    },
+    {
+      "id": 176,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11657.606,
+      "rate": 8.4,
+      "usage": 292.029,
+      "cost": 2453.04
+    },
+    {
+      "id": 167,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10705.996,
+      "rate": 52.0,
+      "usage": 49.433,
+      "cost": 2570.52
+    },
+    {
+      "id": 158,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10532.145,
+      "rate": 2380.0,
+      "usage": 10.035,
+      "cost": 23883.3
+    },
+    {
+      "id": 149,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 22127.332,
+      "rate": 7.25,
+      "usage": 2986.82,
+      "cost": 21654.45
+    },
+    {
+      "id": 140,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11415.405,
+      "rate": 8.4,
+      "usage": 246.853,
+      "cost": 2073.57
+    },
+    {
+      "id": 131,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10561.258,
+      "rate": 52.0,
+      "usage": 44.936,
+      "cost": 2336.67
+    },
+    {
+      "id": 122,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10406.107,
+      "rate": 2380.0,
+      "usage": 8.491,
+      "cost": 20208.58
+    },
+    {
+      "id": 113,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 20577.937,
+      "rate": 7.25,
+      "usage": 2525.596,
+      "cost": 18310.57
+    },
+    {
+      "id": 104,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 11135.644,
+      "rate": 8.4,
+      "usage": 219.676,
+      "cost": 1845.28
+    },
+    {
+      "id": 95,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10413.678,
+      "rate": 52.0,
+      "usage": 37.194,
+      "cost": 1934.09
+    },
+    {
+      "id": 86,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10281.92,
+      "rate": 2380.0,
+      "usage": 7.024,
+      "cost": 16717.12
+    },
+    {
+      "id": 77,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 19002.07,
+      "rate": 7.25,
+      "usage": 2246.575,
+      "cost": 16287.67
+    },
+    {
+      "id": 68,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 10872.764,
+      "rate": 8.4,
+      "usage": 176.423,
+      "cost": 1481.95
+    },
+    {
+      "id": 59,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10271.208,
+      "rate": 52.0,
+      "usage": 32.098,
+      "cost": 1669.1
+    },
+    {
+      "id": 50,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10156.656,
+      "rate": 2380.0,
+      "usage": 6.066,
+      "cost": 14437.08
+    },
+    {
+      "id": 41,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 17286.017,
+      "rate": 7.25,
+      "usage": 1804.813,
+      "cost": 13084.89
+    },
+    {
+      "id": 32,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-06-30",
+      "value": 10607.591,
+      "rate": 8.4,
+      "usage": 145.785,
+      "cost": 1224.59
+    },
+    {
+      "id": 23,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-06-30",
+      "value": 10122.258,
+      "rate": 52.0,
+      "usage": 24.688,
+      "cost": 1283.78
+    },
+    {
+      "id": 14,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-06-30",
+      "value": 10031.866,
+      "rate": 2380.0,
+      "usage": 4.663,
+      "cost": 11097.94
+    },
+    {
+      "id": 5,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-06-30",
+      "value": 15815.144,
+      "rate": 7.25,
+      "usage": 1490.76,
+      "cost": 10808.01
+    },
+    {
+      "id": 427,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 12249.286,
+      "rate": 8.4,
+      "usage": 288.894,
+      "cost": 2426.71
+    },
+    {
+      "id": 418,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 11504.335,
+      "rate": 52.0,
+      "usage": 48.892,
+      "cost": 2542.38
+    },
+    {
+      "id": 409,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 11363.614,
+      "rate": 2380.0,
+      "usage": 9.931,
+      "cost": 23635.78
+    },
+    {
+      "id": 400,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 20427.658,
+      "rate": 7.25,
+      "usage": 2955.07,
+      "cost": 21424.26
+    },
+    {
+      "id": 391,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 12054.101,
+      "rate": 8.4,
+      "usage": 264.384,
+      "cost": 2220.83
+    },
+    {
+      "id": 382,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 11364.035,
+      "rate": 52.0,
+      "usage": 44.782,
+      "cost": 2328.66
+    },
+    {
+      "id": 373,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 11239.072,
+      "rate": 2380.0,
+      "usage": 8.46,
+      "cost": 20134.8
+    },
+    {
+      "id": 364,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 19347.651,
+      "rate": 7.25,
+      "usage": 2515.891,
+      "cost": 18240.21
+    },
+    {
+      "id": 355,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11800.138,
+      "rate": 8.4,
+      "usage": 221.002,
+      "cost": 1856.42
+    },
+    {
+      "id": 346,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 11224.146,
+      "rate": 52.0,
+      "usage": 37.41,
+      "cost": 1945.32
+    },
+    {
+      "id": 337,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 11116.415,
+      "rate": 2380.0,
+      "usage": 7.595,
+      "cost": 18076.1
+    },
+    {
+      "id": 328,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 18047.3,
+      "rate": 7.25,
+      "usage": 2260.366,
+      "cost": 16387.65
+    },
+    {
+      "id": 319,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11581.317,
+      "rate": 8.4,
+      "usage": 179.812,
+      "cost": 1510.42
+    },
+    {
+      "id": 310,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 11086.903,
+      "rate": 52.0,
+      "usage": 32.732,
+      "cost": 1702.06
+    },
+    {
+      "id": 301,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10992.063,
+      "rate": 2380.0,
+      "usage": 6.185,
+      "cost": 14720.3
+    },
+    {
+      "id": 292,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 16769.939,
+      "rate": 7.25,
+      "usage": 1839.686,
+      "cost": 13337.72
+    },
+    {
+      "id": 283,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11346.435,
+      "rate": 8.4,
+      "usage": 151.648,
+      "cost": 1273.84
+    },
+    {
+      "id": 274,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10945.125,
+      "rate": 52.0,
+      "usage": 25.676,
+      "cost": 1335.15
+    },
+    {
+      "id": 265,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10868.702,
+      "rate": 2380.0,
+      "usage": 4.849,
+      "cost": 11540.62
+    },
+    {
+      "id": 256,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 15620.848,
+      "rate": 7.25,
+      "usage": 1550.863,
+      "cost": 11243.76
+    },
+    {
+      "id": 247,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11836.829,
+      "rate": 8.4,
+      "usage": 341.289,
+      "cost": 2866.83
+    },
+    {
+      "id": 238,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10937.433,
+      "rate": 52.0,
+      "usage": 62.093,
+      "cost": 3228.84
+    },
+    {
+      "id": 229,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10769.174,
+      "rate": 2380.0,
+      "usage": 11.736,
+      "cost": 27931.68
+    },
+    {
+      "id": 220,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 21479.434,
+      "rate": 7.25,
+      "usage": 3491.389,
+      "cost": 25312.57
+    },
+    {
+      "id": 211,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11623.853,
+      "rate": 8.4,
+      "usage": 319.477,
+      "cost": 2683.61
+    },
+    {
+      "id": 202,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10792.747,
+      "rate": 52.0,
+      "usage": 54.103,
+      "cost": 2813.36
+    },
+    {
+      "id": 193,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10645.273,
+      "rate": 2380.0,
+      "usage": 10.219,
+      "cost": 24321.22
+    },
+    {
+      "id": 184,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 20671.859,
+      "rate": 7.25,
+      "usage": 3266.88,
+      "cost": 23684.88
+    },
+    {
+      "id": 175,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11365.577,
+      "rate": 8.4,
+      "usage": 274.711,
+      "cost": 2307.57
+    },
+    {
+      "id": 166,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10656.563,
+      "rate": 52.0,
+      "usage": 46.492,
+      "cost": 2417.58
+    },
+    {
+      "id": 157,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10522.11,
+      "rate": 2380.0,
+      "usage": 9.443,
+      "cost": 22474.34
+    },
+    {
+      "id": 148,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 19140.512,
+      "rate": 7.25,
+      "usage": 2809.989,
+      "cost": 20372.42
+    },
+    {
+      "id": 139,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 11168.552,
+      "rate": 8.4,
+      "usage": 249.61,
+      "cost": 2096.72
+    },
+    {
+      "id": 130,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10516.322,
+      "rate": 52.0,
+      "usage": 42.28,
+      "cost": 2198.56
+    },
+    {
+      "id": 121,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10397.616,
+      "rate": 2380.0,
+      "usage": 7.988,
+      "cost": 19011.44
+    },
+    {
+      "id": 112,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 18052.341,
+      "rate": 7.25,
+      "usage": 2375.297,
+      "cost": 17220.9
+    },
+    {
+      "id": 103,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 10915.968,
+      "rate": 8.4,
+      "usage": 206.671,
+      "cost": 1736.04
+    },
+    {
+      "id": 94,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10376.484,
+      "rate": 52.0,
+      "usage": 34.984,
+      "cost": 1819.17
+    },
+    {
+      "id": 85,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10274.896,
+      "rate": 2380.0,
+      "usage": 7.102,
+      "cost": 16902.76
+    },
+    {
+      "id": 76,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 16755.495,
+      "rate": 7.25,
+      "usage": 2113.789,
+      "cost": 15324.97
+    },
+    {
+      "id": 67,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 10696.341,
+      "rate": 8.4,
+      "usage": 165.924,
+      "cost": 1393.76
+    },
+    {
+      "id": 58,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10239.11,
+      "rate": 52.0,
+      "usage": 30.204,
+      "cost": 1570.61
+    },
+    {
+      "id": 49,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10150.59,
+      "rate": 2380.0,
+      "usage": 5.707,
+      "cost": 13582.66
+    },
+    {
+      "id": 40,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 15481.204,
+      "rate": 7.25,
+      "usage": 1697.597,
+      "cost": 12307.58
+    },
+    {
+      "id": 31,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-05-31",
+      "value": 10461.806,
+      "rate": 8.4,
+      "usage": 137.169,
+      "cost": 1152.22
+    },
+    {
+      "id": 22,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-05-31",
+      "value": 10097.57,
+      "rate": 52.0,
+      "usage": 23.224,
+      "cost": 1207.65
+    },
+    {
+      "id": 13,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-05-31",
+      "value": 10027.203,
+      "rate": 2380.0,
+      "usage": 4.386,
+      "cost": 10438.68
+    },
+    {
+      "id": 4,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-05-31",
+      "value": 14324.384,
+      "rate": 7.25,
+      "usage": 1402.79,
+      "cost": 10170.23
+    },
+    {
+      "id": 426,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11960.392,
+      "rate": 8.4,
+      "usage": 306.73,
+      "cost": 2576.53
+    },
+    {
+      "id": 417,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 11455.443,
+      "rate": 52.0,
+      "usage": 55.805,
+      "cost": 2901.86
+    },
+    {
+      "id": 408,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 11353.683,
+      "rate": 2380.0,
+      "usage": 10.547,
+      "cost": 25101.86
+    },
+    {
+      "id": 399,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 17472.588,
+      "rate": 7.25,
+      "usage": 3137.858,
+      "cost": 22749.47
+    },
+    {
+      "id": 390,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11789.717,
+      "rate": 8.4,
+      "usage": 280.825,
+      "cost": 2358.93
+    },
+    {
+      "id": 381,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 11319.253,
+      "rate": 52.0,
+      "usage": 47.557,
+      "cost": 2472.96
+    },
+    {
+      "id": 372,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 11230.612,
+      "rate": 2380.0,
+      "usage": 8.983,
+      "cost": 21379.54
+    },
+    {
+      "id": 363,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 16831.76,
+      "rate": 7.25,
+      "usage": 2871.64,
+      "cost": 20819.39
+    },
+    {
+      "id": 354,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11579.136,
+      "rate": 8.4,
+      "usage": 234.672,
+      "cost": 1971.24
+    },
+    {
+      "id": 345,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 11186.736,
+      "rate": 52.0,
+      "usage": 39.716,
+      "cost": 2065.23
+    },
+    {
+      "id": 336,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 11108.82,
+      "rate": 2380.0,
+      "usage": 8.067,
+      "cost": 19199.46
+    },
+    {
+      "id": 327,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 15786.934,
+      "rate": 7.25,
+      "usage": 2400.438,
+      "cost": 17403.18
+    },
+    {
+      "id": 318,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11401.505,
+      "rate": 8.4,
+      "usage": 205.238,
+      "cost": 1724.0
+    },
+    {
+      "id": 309,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 11054.171,
+      "rate": 52.0,
+      "usage": 34.764,
+      "cost": 1807.73
+    },
+    {
+      "id": 300,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10985.878,
+      "rate": 2380.0,
+      "usage": 6.568,
+      "cost": 15631.84
+    },
+    {
+      "id": 291,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 14930.253,
+      "rate": 7.25,
+      "usage": 1953.053,
+      "cost": 14159.63
+    },
+    {
+      "id": 282,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11194.787,
+      "rate": 8.4,
+      "usage": 161.045,
+      "cost": 1352.78
+    },
+    {
+      "id": 273,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10919.449,
+      "rate": 52.0,
+      "usage": 27.261,
+      "cost": 1417.57
+    },
+    {
+      "id": 264,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10863.853,
+      "rate": 2380.0,
+      "usage": 5.534,
+      "cost": 13170.92
+    },
+    {
+      "id": 255,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 14069.985,
+      "rate": 7.25,
+      "usage": 1647.139,
+      "cost": 11941.76
+    },
+    {
+      "id": 246,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11495.54,
+      "rate": 8.4,
+      "usage": 362.32,
+      "cost": 3043.49
+    },
+    {
+      "id": 237,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10875.34,
+      "rate": 52.0,
+      "usage": 65.954,
+      "cost": 3429.61
+    },
+    {
+      "id": 228,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10757.438,
+      "rate": 2380.0,
+      "usage": 12.463,
+      "cost": 29661.94
+    },
+    {
+      "id": 219,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 17988.045,
+      "rate": 7.25,
+      "usage": 3706.949,
+      "cost": 26875.38
+    },
+    {
+      "id": 210,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11304.376,
+      "rate": 8.4,
+      "usage": 339.31,
+      "cost": 2850.2
+    },
+    {
+      "id": 201,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10738.644,
+      "rate": 52.0,
+      "usage": 57.449,
+      "cost": 2987.35
+    },
+    {
+      "id": 192,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10635.054,
+      "rate": 2380.0,
+      "usage": 10.849,
+      "cost": 25820.62
+    },
+    {
+      "id": 183,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 17404.979,
+      "rate": 7.25,
+      "usage": 3470.039,
+      "cost": 25157.78
+    },
+    {
+      "id": 174,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 11090.866,
+      "rate": 8.4,
+      "usage": 291.671,
+      "cost": 2450.04
+    },
+    {
+      "id": 165,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10610.071,
+      "rate": 52.0,
+      "usage": 53.066,
+      "cost": 2759.43
+    },
+    {
+      "id": 156,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10512.667,
+      "rate": 2380.0,
+      "usage": 10.029,
+      "cost": 23869.02
+    },
+    {
+      "id": 147,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 16330.523,
+      "rate": 7.25,
+      "usage": 2983.803,
+      "cost": 21632.57
+    },
+    {
+      "id": 138,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 10918.942,
+      "rate": 8.4,
+      "usage": 265.132,
+      "cost": 2227.11
+    },
+    {
+      "id": 129,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10474.042,
+      "rate": 52.0,
+      "usage": 44.9,
+      "cost": 2334.8
+    },
+    {
+      "id": 120,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10389.628,
+      "rate": 2380.0,
+      "usage": 8.481,
+      "cost": 20184.78
+    },
+    {
+      "id": 111,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 15677.044,
+      "rate": 7.25,
+      "usage": 2711.166,
+      "cost": 19655.95
+    },
+    {
+      "id": 102,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 10709.297,
+      "rate": 8.4,
+      "usage": 219.454,
+      "cost": 1843.41
+    },
+    {
+      "id": 93,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10341.5,
+      "rate": 52.0,
+      "usage": 37.14,
+      "cost": 1931.28
+    },
+    {
+      "id": 84,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10267.794,
+      "rate": 2380.0,
+      "usage": 7.544,
+      "cost": 17954.72
+    },
+    {
+      "id": 75,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 14641.706,
+      "rate": 7.25,
+      "usage": 2244.778,
+      "cost": 16274.64
+    },
+    {
+      "id": 66,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 10530.417,
+      "rate": 8.4,
+      "usage": 189.386,
+      "cost": 1590.84
+    },
+    {
+      "id": 57,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10208.906,
+      "rate": 52.0,
+      "usage": 32.079,
+      "cost": 1668.11
+    },
+    {
+      "id": 48,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10144.883,
+      "rate": 2380.0,
+      "usage": 6.06,
+      "cost": 14422.8
+    },
+    {
+      "id": 39,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 13783.607,
+      "rate": 7.25,
+      "usage": 1802.207,
+      "cost": 13066.0
+    },
+    {
+      "id": 30,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-04-30",
+      "value": 10324.637,
+      "rate": 8.4,
+      "usage": 145.669,
+      "cost": 1223.62
+    },
+    {
+      "id": 21,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-04-30",
+      "value": 10074.346,
+      "rate": 52.0,
+      "usage": 24.658,
+      "cost": 1282.22
+    },
+    {
+      "id": 12,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-04-30",
+      "value": 10022.817,
+      "rate": 2380.0,
+      "usage": 5.006,
+      "cost": 11914.28
+    },
+    {
+      "id": 3,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-04-30",
+      "value": 12921.594,
+      "rate": 7.25,
+      "usage": 1489.874,
+      "cost": 10801.59
+    },
+    {
+      "id": 425,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11653.662,
+      "rate": 8.4,
+      "usage": 294.662,
+      "cost": 2475.16
+    },
+    {
+      "id": 416,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 11399.638,
+      "rate": 52.0,
+      "usage": 53.638,
+      "cost": 2789.18
+    },
+    {
+      "id": 407,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 11343.136,
+      "rate": 2380.0,
+      "usage": 10.136,
+      "cost": 24123.68
+    },
+    {
+      "id": 398,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 14334.73,
+      "rate": 7.25,
+      "usage": 3014.73,
+      "cost": 21856.79
+    },
+    {
+      "id": 389,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11508.892,
+      "rate": 8.4,
+      "usage": 269.892,
+      "cost": 2267.09
+    },
+    {
+      "id": 380,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 11271.696,
+      "rate": 52.0,
+      "usage": 45.696,
+      "cost": 2376.19
+    },
+    {
+      "id": 371,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 11221.629,
+      "rate": 2380.0,
+      "usage": 8.629,
+      "cost": 20537.02
+    },
+    {
+      "id": 362,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 13960.12,
+      "rate": 7.25,
+      "usage": 2760.12,
+      "cost": 20010.87
+    },
+    {
+      "id": 353,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11344.464,
+      "rate": 8.4,
+      "usage": 225.464,
+      "cost": 1893.9
+    },
+    {
+      "id": 344,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 11147.02,
+      "rate": 52.0,
+      "usage": 41.02,
+      "cost": 2133.04
+    },
+    {
+      "id": 335,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 11100.753,
+      "rate": 2380.0,
+      "usage": 7.753,
+      "cost": 18452.14
+    },
+    {
+      "id": 326,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 13386.496,
+      "rate": 7.25,
+      "usage": 2306.496,
+      "cost": 16722.1
+    },
+    {
+      "id": 317,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11196.267,
+      "rate": 8.4,
+      "usage": 197.267,
+      "cost": 1657.04
+    },
+    {
+      "id": 308,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 11019.407,
+      "rate": 52.0,
+      "usage": 33.407,
+      "cost": 1737.16
+    },
+    {
+      "id": 299,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10979.31,
+      "rate": 2380.0,
+      "usage": 6.31,
+      "cost": 15017.8
+    },
+    {
+      "id": 290,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 12977.2,
+      "rate": 7.25,
+      "usage": 2017.2,
+      "cost": 14624.7
+    },
+    {
+      "id": 281,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11033.742,
+      "rate": 8.4,
+      "usage": 154.742,
+      "cost": 1299.83
+    },
+    {
+      "id": 272,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10892.188,
+      "rate": 52.0,
+      "usage": 26.188,
+      "cost": 1361.78
+    },
+    {
+      "id": 263,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10858.319,
+      "rate": 2380.0,
+      "usage": 5.319,
+      "cost": 12659.22
+    },
+    {
+      "id": 254,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 12422.846,
+      "rate": 7.25,
+      "usage": 1582.846,
+      "cost": 11475.63
+    },
+    {
+      "id": 245,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 11133.22,
+      "rate": 8.4,
+      "usage": 374.22,
+      "cost": 3143.45
+    },
+    {
+      "id": 236,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10809.386,
+      "rate": 52.0,
+      "usage": 63.386,
+      "cost": 3296.07
+    },
+    {
+      "id": 227,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10744.975,
+      "rate": 2380.0,
+      "usage": 11.975,
+      "cost": 28500.5
+    },
+    {
+      "id": 218,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 14281.096,
+      "rate": 7.25,
+      "usage": 3561.096,
+      "cost": 25817.95
+    },
+    {
+      "id": 209,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10965.066,
+      "rate": 8.4,
+      "usage": 326.066,
+      "cost": 2738.95
+    },
+    {
+      "id": 200,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10681.195,
+      "rate": 52.0,
+      "usage": 55.195,
+      "cost": 2870.14
+    },
+    {
+      "id": 191,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10624.205,
+      "rate": 2380.0,
+      "usage": 11.205,
+      "cost": 26667.9
+    },
+    {
+      "id": 182,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 13934.94,
+      "rate": 7.25,
+      "usage": 3334.94,
+      "cost": 24178.32
+    },
+    {
+      "id": 173,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10799.195,
+      "rate": 8.4,
+      "usage": 280.195,
+      "cost": 2353.64
+    },
+    {
+      "id": 164,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10557.005,
+      "rate": 52.0,
+      "usage": 51.005,
+      "cost": 2652.26
+    },
+    {
+      "id": 155,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10502.638,
+      "rate": 2380.0,
+      "usage": 9.638,
+      "cost": 22938.44
+    },
+    {
+      "id": 146,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 13346.72,
+      "rate": 7.25,
+      "usage": 2866.72,
+      "cost": 20783.72
+    },
+    {
+      "id": 137,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10653.81,
+      "rate": 8.4,
+      "usage": 254.81,
+      "cost": 2140.4
+    },
+    {
+      "id": 128,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10429.142,
+      "rate": 52.0,
+      "usage": 43.142,
+      "cost": 2243.38
+    },
+    {
+      "id": 119,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10381.147,
+      "rate": 2380.0,
+      "usage": 8.147,
+      "cost": 19389.86
+    },
+    {
+      "id": 110,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 12965.878,
+      "rate": 7.25,
+      "usage": 2605.878,
+      "cost": 18892.62
+    },
+    {
+      "id": 101,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10489.843,
+      "rate": 8.4,
+      "usage": 210.843,
+      "cost": 1771.08
+    },
+    {
+      "id": 92,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10304.36,
+      "rate": 52.0,
+      "usage": 38.36,
+      "cost": 1994.72
+    },
+    {
+      "id": 83,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10260.25,
+      "rate": 2380.0,
+      "usage": 7.25,
+      "cost": 17255.0
+    },
+    {
+      "id": 74,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 12396.928,
+      "rate": 7.25,
+      "usage": 2156.928,
+      "cost": 15637.73
+    },
+    {
+      "id": 65,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10341.031,
+      "rate": 8.4,
+      "usage": 182.031,
+      "cost": 1529.06
+    },
+    {
+      "id": 56,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10176.827,
+      "rate": 52.0,
+      "usage": 30.827,
+      "cost": 1603.0
+    },
+    {
+      "id": 47,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10138.823,
+      "rate": 2380.0,
+      "usage": 5.823,
+      "cost": 13858.74
+    },
+    {
+      "id": 38,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 11981.4,
+      "rate": 7.25,
+      "usage": 1861.4,
+      "cost": 13495.15
+    },
+    {
+      "id": 29,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-03-31",
+      "value": 10178.968,
+      "rate": 8.4,
+      "usage": 139.968,
+      "cost": 1175.73
+    },
+    {
+      "id": 20,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-03-31",
+      "value": 10049.688,
+      "rate": 52.0,
+      "usage": 23.688,
+      "cost": 1231.78
+    },
+    {
+      "id": 11,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-03-31",
+      "value": 10017.811,
+      "rate": 2380.0,
+      "usage": 4.811,
+      "cost": 11450.18
+    },
+    {
+      "id": 2,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-03-31",
+      "value": 11431.72,
+      "rate": 7.25,
+      "usage": 1431.72,
+      "cost": 10379.97
+    },
+    {
+      "id": 424,
+      "branch_id": 12,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 11359.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 415,
+      "branch_id": 12,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 11346.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 406,
+      "branch_id": 12,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 11333.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 397,
+      "branch_id": 12,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 11320.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 388,
+      "branch_id": 11,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 11239.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 379,
+      "branch_id": 11,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 11226.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 370,
+      "branch_id": 11,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 11213.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 361,
+      "branch_id": 11,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 11200.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 352,
+      "branch_id": 10,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 11119.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 343,
+      "branch_id": 10,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 11106.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 334,
+      "branch_id": 10,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 11093.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 325,
+      "branch_id": 10,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 11080.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 316,
+      "branch_id": 9,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10999.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 307,
+      "branch_id": 9,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10986.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 298,
+      "branch_id": 9,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10973.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 289,
+      "branch_id": 9,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10960.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 280,
+      "branch_id": 8,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10879.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 271,
+      "branch_id": 8,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10866.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 262,
+      "branch_id": 8,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10853.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 253,
+      "branch_id": 8,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10840.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 244,
+      "branch_id": 7,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10759.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 235,
+      "branch_id": 7,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10746.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 226,
+      "branch_id": 7,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10733.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 217,
+      "branch_id": 7,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10720.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 208,
+      "branch_id": 6,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10639.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 199,
+      "branch_id": 6,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10626.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 190,
+      "branch_id": 6,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10613.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 181,
+      "branch_id": 6,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10600.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 172,
+      "branch_id": 5,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10519.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 163,
+      "branch_id": 5,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10506.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 154,
+      "branch_id": 5,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10493.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 145,
+      "branch_id": 5,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10480.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 136,
+      "branch_id": 4,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10399.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 127,
+      "branch_id": 4,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10386.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 118,
+      "branch_id": 4,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10373.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 109,
+      "branch_id": 4,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10360.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 100,
+      "branch_id": 3,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10279.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 91,
+      "branch_id": 3,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10266.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 82,
+      "branch_id": 3,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10253.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 73,
+      "branch_id": 3,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10240.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 64,
+      "branch_id": 2,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10159.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 55,
+      "branch_id": 2,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10146.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 46,
+      "branch_id": 2,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10133.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 37,
+      "branch_id": 2,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10120.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 28,
+      "branch_id": 1,
+      "resource_id": 15,
+      "day": "2026-02-28",
+      "value": 10039.0,
+      "rate": 8.4,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 19,
+      "branch_id": 1,
+      "resource_id": 14,
+      "day": "2026-02-28",
+      "value": 10026.0,
+      "rate": 52.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 10,
+      "branch_id": 1,
+      "resource_id": 13,
+      "day": "2026-02-28",
+      "value": 10013.0,
+      "rate": 2380.0,
+      "usage": null,
+      "cost": null
+    },
+    {
+      "id": 1,
+      "branch_id": 1,
+      "resource_id": 12,
+      "day": "2026-02-28",
+      "value": 10000.0,
+      "rate": 7.25,
+      "usage": null,
+      "cost": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "branch_id": 1,
+      "work_id": 4,
+      "day": "2026-11-29",
+      "person": "Мария Орлова",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 2,
+      "branch_id": 2,
+      "work_id": 5,
+      "day": "2026-11-30",
+      "person": "Олег Белов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 3,
+      "branch_id": 3,
+      "work_id": 6,
+      "day": "2026-12-01",
+      "person": "Анна Захарова",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 4,
+      "branch_id": 4,
+      "work_id": 7,
+      "day": "2026-12-02",
+      "person": "Виктор Смирнов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 5,
+      "branch_id": 5,
+      "work_id": 4,
+      "day": "2026-12-03",
+      "person": "Мария Орлова",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 6,
+      "branch_id": 6,
+      "work_id": 5,
+      "day": "2026-12-04",
+      "person": "Олег Белов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 7,
+      "branch_id": 7,
+      "work_id": 6,
+      "day": "2026-12-05",
+      "person": "Анна Захарова",
+      "note": "Плановые работы по графику",
+      "done": 1,
+      "finished": null
+    },
+    {
+      "id": 8,
+      "branch_id": 8,
+      "work_id": 7,
+      "day": "2026-12-06",
+      "person": "Виктор Смирнов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 9,
+      "branch_id": 9,
+      "work_id": 4,
+      "day": "2026-12-07",
+      "person": "Мария Орлова",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 10,
+      "branch_id": 10,
+      "work_id": 5,
+      "day": "2026-12-08",
+      "person": "Олег Белов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 11,
+      "branch_id": 11,
+      "work_id": 6,
+      "day": "2026-12-09",
+      "person": "Анна Захарова",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    },
+    {
+      "id": 12,
+      "branch_id": 12,
+      "work_id": 7,
+      "day": "2026-12-10",
+      "person": "Виктор Смирнов",
+      "note": "Плановые работы по графику",
+      "done": 0,
+      "finished": null
+    }
+  ]
+}
